@@ -6,7 +6,7 @@
 
 ## 👨‍💻 About Me
 
-I am a **System Engineer and Full Stack Developer with 2+ years of professional experience** in designing, developing, managing, and maintaining scalable software solutions, with a strong focus on **SaaS (Software as a Service) platforms**.
+I am a **System Engineer and Full Stack Developer with 2 years of professional experience** in designing, developing, managing, and maintaining scalable software solutions, with a strong focus on **SaaS (Software as a Service) platforms**.
 
 My expertise spans backend engineering, full-stack application development, system architecture, database management, API development, system integration, and technical operations. I have hands-on experience working with multiple industry-focused SaaS solutions, including **School Management Systems, Hotel Management Systems, Logistics Software, and Monitoring & Evaluation (M&E) Platforms**.
 
