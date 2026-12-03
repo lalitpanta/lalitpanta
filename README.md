@@ -119,11 +119,6 @@ Working across multiple SaaS-based software products, contributing to system eng
 - Supporting backend development, API integrations, and database operations.
 - Improving operational processes through scalable software solutions.
 
-**📊 Monitoring & Evaluation (M&E) Software**
-- Working on a Monitoring and Evaluation platform for managing projects, activities, and performance data.
-- Supporting data collection, reporting, tracking, and monitoring workflows.
-- Developing and maintaining system functionalities and backend processes.
-- Contributing to efficient data management and reporting mechanisms.
 
 ### 🗳️ Blockchain-Based Electronic Voting System
 - Developed a blockchain-based electronic voting platform using Ethereum.
